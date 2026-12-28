@@ -1,0 +1,43 @@
+# Padtop TV Game Launcher
+
+Hold the Home button on your controller, and your PC moves to the TV: the picture, the sound and all your games on one screen. Leave, and your desk is back the way it was.
+
+[![Watch the video: 41 seconds, from the desk to the TV and back](pictures/watch-the-video.jpg)](https://youtu.be/W7y0Xhvwx5A)
+
+**[Download for Windows 10 and 11](https://github.com/ziyadld-ghk/nova-releases/releases/latest/download/PadtopSetup.exe)** · [Website](https://padtop.pages.dev) · [What's new](https://github.com/ziyadld-ghk/nova-releases/releases)
+
+Free for 7 days with everything in it. Then $9.99 once, no subscription.
+
+## What it does
+
+| | |
+|---|---|
+| ![A PC at the desk, an arrow, and the same PC on the TV](pictures/to-the-tv.jpg) | ![The Library with 24 covers](pictures/library.jpg) |
+| **One button to the TV.** The picture and the sound go there and the other screens turn off. When you leave, every screen, window and sound setting goes back. | **One Library.** Games from Steam, Epic Games, GOG, the Xbox app, the EA app, Ubisoft Connect and Rockstar Games, and from the emulators on your PC. |
+| ![The quick menu over a racing game](pictures/menu.jpg) | ![The volume sliders over a game](pictures/volume.jpg) |
+| **A menu over every game.** Press Home while you play: sound, friends, screenshots, the FPS counter, another game. | **A volume for every app.** Turn the game up and the chat down without leaving the game. |
+| ![A list of programs to pick from](pictures/add-a-game.jpg) | ![The Gallery with screenshots and videos](pictures/captures.jpg) |
+| **Anything else, added by you.** Pick a game or a program from a list with the controller, and give it your own cover. | **Screenshots and videos.** The last 30 seconds to 5 minutes of play, too. They are normal files in your Videos folder. |
+
+There is also a player for your own movies, HDR with test pictures, play time with limits and reminders, and 12 languages.
+
+## What you need
+
+- Windows 10 or 11, 64-bit, and a TV or monitor connected to the PC.
+- A controller: an Xbox-style one, a DualSense or a DualShock 4. A mouse and keyboard work too.
+
+Padtop starts the games and emulators you already have. It comes with none.
+
+## Installing it
+
+The installer has no paid publisher certificate yet, so Windows shows "Windows protected your PC": choose **More info**, then **Run anyway**. Each [release](https://github.com/ziyadld-ghk/nova-releases/releases) shows the SHA-256 of its files. On a PC where Smart App Control is switched on, Windows blocks installers like this one completely.
+
+It installs for your Windows account only and doesn't ask for administrator rights. To remove it, use Settings > Apps.
+
+## About this page
+
+Padtop is not open source. This page holds the installers and the notes for each version. "Nova" in its address, and the file `NovaSetup.exe`, come from the app's first name: old versions look for that file when they update. Both files are the same installer.
+
+A question, a problem or a wish? [Open an issue](https://github.com/ziyadld-ghk/nova-releases/issues) or write to padtop.app@outlook.com.
+
+<sub>Steam, Epic Games, GOG, Xbox, EA, Ubisoft, Rockstar Games, DualSense and DualShock are trademarks of their owners. Padtop is not affiliated with them or endorsed by them. The games in the pictures are made-up examples.</sub>
