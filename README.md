@@ -19,6 +19,8 @@ Free for 7 days with everything in it. Then $9.99 once, no subscription.
 | ![A list of programs to pick from](pictures/add-a-game.jpg) | ![The Gallery with screenshots and videos](pictures/captures.jpg) |
 | **Anything else, added by you.** Pick a game or a program from a list with the controller, and give it your own cover. | **Screenshots and videos.** The last 30 seconds to 5 minutes of play, too. They are normal files in your Videos folder. |
 
+**Turned on from the couch.** Wake the PC with your controller, its adapter or your phone, and Padtop opens on the TV by itself. Not every controller or adapter can wake a PC: Settings → System → Turn on & off shows what can turn on yours, with a test and a guide.
+
 There is also a player for your own movies, HDR with test pictures, play time with limits and reminders, and 12 languages.
 
 ## What you need
@@ -46,6 +48,7 @@ For a PC on the TV, with or without Padtop:
 - [Xbox mode on Windows 11 with a TV or a second screen](https://padtop.pages.dev/xbox-mode-tv)
 - [Steam Big Picture, Xbox mode, Playnite, Big Box or Padtop?](https://padtop.pages.dev/steam-big-picture-alternatives)
 - [Choose what the Xbox button does on a PC](https://padtop.pages.dev/xbox-button-windows)
+- [Turn on your PC with a controller: which ones can do it](https://padtop.pages.dev/turn-on-pc-with-controller)
 
 ## About this page
 
