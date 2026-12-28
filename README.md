@@ -2,9 +2,9 @@
 
 Hold the Home button on your controller, and your PC moves to the TV: the picture, the sound and all your games on one screen. Leave, and your desk is back the way it was.
 
-[![Watch the video: 41 seconds, from the desk to the TV and back](pictures/watch-the-video.jpg)](https://youtu.be/W7y0Xhvwx5A)
+[![Watch the video: 39 seconds, from the desk to the TV and back](pictures/watch-the-video.jpg)](https://padtop.pages.dev/#trailer-title)
 
-**[Download for Windows 10 and 11](https://github.com/ziyadld-ghk/nova-releases/releases/latest/download/PadtopSetup.exe)** · [Website](https://padtop.pages.dev) · [Every step on video, 74 seconds](https://youtu.be/596ffoN0eM8) · [What's new](https://github.com/ziyadld-ghk/nova-releases/releases)
+**[Download for Windows 10 and 11](https://github.com/ziyadld-ghk/nova-releases/releases/latest/download/PadtopSetup.exe)** · [Website](https://padtop.pages.dev) · [What's new](https://github.com/ziyadld-ghk/nova-releases/releases)
 
 Free for 7 days with everything in it. Then $9.99 once, no subscription.
 
