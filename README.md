@@ -34,6 +34,19 @@ The installer has no paid publisher certificate yet, so Windows shows "Windows p
 
 It installs for your Windows account only and doesn't ask for administrator rights. To remove it, use Settings > Apps.
 
+**No warning in the [Microsoft Store](https://apps.microsoft.com/detail/9NFDQ5G535JH?cid=github).** Microsoft checks and signs that version, so it also installs where Smart App Control is on. Its price and free trial are on the Store page.
+
+## Guides
+
+For a PC on the TV, with or without Padtop:
+
+- [How to play PC games on your TV with a controller](https://padtop.pages.dev/play-pc-games-on-tv)
+- [Switch your PC's picture and sound to the TV with one click](https://padtop.pages.dev/switch-pc-to-tv)
+- [Turn a Windows PC into a console: what works and what doesn't](https://padtop.pages.dev/turn-pc-into-console)
+- [Xbox mode on Windows 11 with a TV or a second screen](https://padtop.pages.dev/xbox-mode-tv)
+- [Steam Big Picture, Xbox mode, Playnite, Big Box or Padtop?](https://padtop.pages.dev/steam-big-picture-alternatives)
+- [Choose what the Xbox button does on a PC](https://padtop.pages.dev/xbox-button-windows)
+
 ## About this page
 
 Padtop is not open source. This page holds the installers and the notes for each version. "Nova" in its address, and the file `NovaSetup.exe`, come from the app's first name: old versions look for that file when they update. Both files are the same installer.
