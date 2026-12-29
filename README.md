@@ -21,6 +21,8 @@ Free for 7 days with everything in it. Then $9.99 once, no subscription.
 
 **Turned on from the couch.** Wake the PC with your controller, its adapter or your phone, and Padtop opens on the TV by itself. Not every controller or adapter can wake a PC: Settings → System → Turn on & off shows what can turn on yours, with a test and a guide.
 
+**The TV follows, like with a console.** TVs from LG and Sony and Roku TVs turn on with Padtop, switch to the PC's input and go off with the PC, over your home network. Samsung TVs turn on and off. Connect yours once: Settings → Picture & sound → Screen.
+
 There is also a player for your own movies, HDR with test pictures, play time with limits and reminders, and 12 languages.
 
 ## What you need
@@ -46,11 +48,14 @@ For a PC on the TV, with or without Padtop:
 - [No sound on the TV from your PC? What to do, in order](https://padtop.pages.dev/no-sound-on-tv-from-pc)
 - [TV settings for a PC: 7 things to change before you play](https://padtop.pages.dev/tv-settings-for-pc)
 - [Switch your PC's picture and sound to the TV with one click](https://padtop.pages.dev/switch-pc-to-tv)
+- [Make your TV turn on and off with your PC, without HDMI-CEC](https://padtop.pages.dev/tv-on-and-off-with-pc)
 - [Turn a Windows PC into a console: what works and what doesn't](https://padtop.pages.dev/turn-pc-into-console)
 - [Xbox mode on Windows 11 with a TV or a second screen](https://padtop.pages.dev/xbox-mode-tv)
 - [Steam Big Picture, Xbox mode, Playnite, Big Box or Padtop?](https://padtop.pages.dev/steam-big-picture-alternatives)
+- [Playnite alternatives for the TV, and when to stay with it](https://padtop.pages.dev/playnite-alternatives-tv)
 - [Steam Machine, or the gaming PC you already have?](https://padtop.pages.dev/steam-machine-or-pc)
 - [Is your PC better than a PS5? The page looks up your graphics card](https://padtop.pages.dev/is-my-pc-better-than-a-ps5)
+- [Can my PC run GTA 6? Your graphics card next to the four consoles that do](https://padtop.pages.dev/can-my-pc-run-gta-6)
 - [Is your PC as fast as a Steam Machine? More than half on Steam are](https://padtop.pages.dev/is-my-pc-as-fast-as-a-steam-machine)
 - [Choose what the Xbox button does on a PC](https://padtop.pages.dev/xbox-button-windows)
 - [Turn on your PC with a controller: which ones can do it](https://padtop.pages.dev/turn-on-pc-with-controller)
