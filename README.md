@@ -43,10 +43,13 @@ It installs for your Windows account only and doesn't ask for administrator righ
 For a PC on the TV, with or without Padtop:
 
 - [How to play PC games on your TV with a controller](https://padtop.pages.dev/play-pc-games-on-tv)
+- [No sound on the TV from your PC? What to do, in order](https://padtop.pages.dev/no-sound-on-tv-from-pc)
+- [TV settings for a PC: 7 things to change before you play](https://padtop.pages.dev/tv-settings-for-pc)
 - [Switch your PC's picture and sound to the TV with one click](https://padtop.pages.dev/switch-pc-to-tv)
 - [Turn a Windows PC into a console: what works and what doesn't](https://padtop.pages.dev/turn-pc-into-console)
 - [Xbox mode on Windows 11 with a TV or a second screen](https://padtop.pages.dev/xbox-mode-tv)
 - [Steam Big Picture, Xbox mode, Playnite, Big Box or Padtop?](https://padtop.pages.dev/steam-big-picture-alternatives)
+- [Steam Machine, or the gaming PC you already have?](https://padtop.pages.dev/steam-machine-or-pc)
 - [Choose what the Xbox button does on a PC](https://padtop.pages.dev/xbox-button-windows)
 - [Turn on your PC with a controller: which ones can do it](https://padtop.pages.dev/turn-on-pc-with-controller)
 
