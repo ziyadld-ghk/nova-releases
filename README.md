@@ -13,7 +13,7 @@ Free for 7 days with everything in it. Then $9.99 once, no subscription.
 | | |
 |---|---|
 | ![A PC at the desk, an arrow, and the same PC on the TV](pictures/to-the-tv.jpg) | ![The Library with 24 covers](pictures/library.jpg) |
-| **One button to the TV.** The picture and the sound go there and the other screens turn off. When you leave, every screen, window and sound setting goes back. | **One Library.** Games from Steam, Epic Games, GOG, the Xbox app, the EA app, Ubisoft Connect and Rockstar Games, and from the emulators on your PC. |
+| **One button to the TV.** The picture and the sound go there and the other screens turn off. When you leave, every screen, window and sound setting goes back. | **One Library.** Games from Steam, Epic Games, GOG, the Xbox app, the EA app, Ubisoft Connect, Battle.net and Rockstar Games, and from the emulators on your PC. |
 | ![The quick menu over a racing game](pictures/menu.jpg) | ![The volume sliders over a game](pictures/volume.jpg) |
 | **A menu over every game.** Press Home while you play: sound, friends, screenshots, the FPS counter, another game. | **A volume for every app.** Turn the game up and the chat down without leaving the game. |
 | ![A list of programs to pick from](pictures/add-a-game.jpg) | ![The Gallery with screenshots and videos](pictures/captures.jpg) |
@@ -61,4 +61,4 @@ Padtop is not open source. This page holds the installers and the notes for each
 
 A question, a problem or a wish? [Open an issue](https://github.com/ziyadld-ghk/nova-releases/issues) or write to padtop.app@outlook.com.
 
-<sub>Steam, Epic Games, GOG, Xbox, EA, Ubisoft, Rockstar Games, DualSense and DualShock are trademarks of their owners. Padtop is not affiliated with them or endorsed by them. The games in the pictures are made-up examples.</sub>
+<sub>Steam, Epic Games, GOG, Xbox, EA, Ubisoft, Battle.net, Rockstar Games, DualSense and DualShock are trademarks of their owners. Padtop is not affiliated with them or endorsed by them. The games in the pictures are made-up examples.</sub>
