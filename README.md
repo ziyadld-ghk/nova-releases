@@ -4,6 +4,8 @@ Hold the Home button on your controller, and your PC moves to the TV: the pictur
 
 [![Watch the video: 39 seconds, from the desk to the TV and back](pictures/watch-the-video.jpg)](https://padtop.pages.dev/#trailer-title)
 
+[Every step in 74 seconds, in 4K on YouTube](https://youtu.be/V6vYI07l4Qo)
+
 **[Download for Windows 10 and 11](https://github.com/ziyadld-ghk/nova-releases/releases/latest/download/PadtopSetup.exe)** · [Website](https://padtop.pages.dev) · [What's new](https://github.com/ziyadld-ghk/nova-releases/releases)
 
 Free for 7 days with everything in it. Then $9.99 once, no subscription.
