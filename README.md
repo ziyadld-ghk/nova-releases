@@ -50,6 +50,7 @@ For a PC on the TV, with or without Padtop:
 - [Xbox mode on Windows 11 with a TV or a second screen](https://padtop.pages.dev/xbox-mode-tv)
 - [Steam Big Picture, Xbox mode, Playnite, Big Box or Padtop?](https://padtop.pages.dev/steam-big-picture-alternatives)
 - [Steam Machine, or the gaming PC you already have?](https://padtop.pages.dev/steam-machine-or-pc)
+- [Is your PC as fast as a Steam Machine? More than half on Steam are](https://padtop.pages.dev/is-my-pc-as-fast-as-a-steam-machine)
 - [Choose what the Xbox button does on a PC](https://padtop.pages.dev/xbox-button-windows)
 - [Turn on your PC with a controller: which ones can do it](https://padtop.pages.dev/turn-on-pc-with-controller)
 
